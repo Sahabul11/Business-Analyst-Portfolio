@@ -118,7 +118,6 @@ I will continue adding SQL queries, practical exercises, and business case studi
 - Sales and service performance understanding
 
 ## 🎓 Education
-
 **Bachelor of Arts (BA Programme)**  
 Indira Gandhi National Open University (IGNOU) | 2021
 
